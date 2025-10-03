@@ -1,0 +1,5 @@
+{
+  "name": "Guia de Plantio Sazonal",
+  "description": "Um aplicativo com tema de agronomia que sugere o que plantar em cada estação do ano no Brasil, usando a API do Gemini para fornecer recomendações.",
+  "requestFramePermissions": []
+}
